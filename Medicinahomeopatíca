@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medicina Homeopática y obvinocultura — Guía completa </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f9fb; --card:#ffffff; --accent:#3AA76D; --muted:#6b7280; --hero:#2D8CC4; --soft:#FCEFD8;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Nunito',system-ui,Segoe UI,Roboto,Arial; margin:0; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(135deg,var(--hero),#6EC1E4); color:white}
+    .container{max-width:var(--maxw); margin:0 auto; padding:28px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#fff3,#ffffff20);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(13,52,68,0.12)}
+    .logo svg{width:34px;height:34px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:48px 0}
+    .hero h1{font-family:'Playfair Display';font-size:42px;margin:0 0 12px}
+    .hero p{color:rgba(255,255,255,0.92);margin:0 0 20px;font-size:18px}
+    .cta{display:inline-block;background:var(--soft);color:var(--hero);padding:10px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+    .card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(15,23,42,0.06)}
+    main{padding:36px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .section{margin-bottom:28px}
+    h2{font-family:'Playfair Display';margin:0 0 12px}
+    h3{margin:0 0 8px}
+    p{line-height:1.55;color:var(--muted)}
+    ul{padding-left:18px;color:var(--muted)}
+    .accent{color:var(--accent);font-weight:700}
+    footer{padding:36px 0;color:var(--muted)}
+    /* Responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:1fr 1fr}.nav{flex-direction:column;align-items:flex-start}.hero img{width:100%}}
+    @media (max-width:640px){.grid{grid-template-columns:1fr}}
+    /* Accordion */
+    .accordion{border-radius:12px;overflow:hidden}
+    .acc-item{border-bottom:1px solid #eef2f7}
+    .acc-head{padding:16px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+    .acc-body{padding:0 16px 16px 16px;display:none}
+    .chip{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef7f1;color:var(--accent);font-weight:700}
+    .badge{background:#fff;padding:6px 10px;border-radius:8px;font-weight:700}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C9.8 2 7.5 3 6 5c-1.1 1.6-1.4 3.6-1 5.4C5.5 12.5 6.4 14 8 15c1.6 1 3.2 1 4 1s2.4 0 4-1c1.6-1 2.5-2.5 3-4.6.4-1.8.1-3.8-1-5.4C16.5 3 14.2 2 12 2z" fill="white" opacity="0.96"/></svg>
+        </div>
+        <div>
+          <div style="font-weight:800;font-size:18px">Ovinocultura y medicina homeopática</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.85)">Guía completa</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Qué es</a>
+        <a href="#manejo">Manejo</a>
+        <a href="#sanidad">Sanidad</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+    <div class="container hero">
+      <div>
+        <h1>Medicina Homeopática y Ovinocultura</h1>
+        <p>Una guía visual y práctica para iniciar y mejorar sistemas de producción de las diferentes razas de  ovejas: Desde alimentación y reproducción hasta tratamientos Homeopáticos y de uso convencional y actividades productivas.</p>
+        <a class="cta" href="#about">Comenzar guía</a>
+        <div style="margin-top:22px;display:flex;gap:10px;align-items:center">
+          <div class="card" style="display:inline-block;min-width:160px">
+            <div style="font-size:12px;color:var(--muted)">Productos</div>
+            <div style="font-weight:800;font-size:18px">Carne • Lana • Leche</div>
+          </div>
+          <div class="card" style="display:inline-block;min-width:160px">
+            <div style="font-size:12px;color:var(--muted)">Tamaño inicial</div>
+            <div style="font-weight:800;font-size:18px">Mediano a pequeño</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <img src=https://plus.unsplash.com/premium_photo-1666777246850-e18916172de7?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D alt="ovejas" style="width:100%;border-radius:8px;margin-bottom:12px">
+          <div style="font-weight:700">¿Por qué ovino?</div>
+          <div style="color:var(--muted);font-size:14px">Bajo costo, adaptación a suelos pobres y valor comercial en múltiples productos.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <div class="card" style="padding:24px;display:flex;gap:18px;align-items:center">
+        <div style="flex:1">
+          <h2>¿Qué es la ovinocultura?</h2>
+          <p>¿La ovinocultura es la rama de la ganadería destinada a la cría y aprovechamiento de ovejas. Integra prácticas de alimentación, reproducción, manejo y sanidad con el objetivo de obtener carne, lana, leche y subproductos </p>
+          <h2>¿Qué es la homeopatía?<h/2>
+           
+            </p> La homeopatía es un sistema de medicina alternativa que se basa en la idea de que “lo similar cura lo similar”, es decir, que una sustancia que provoca ciertos síntomas en una persona sana puede, en dosis muy pequeñas, ayudar a tratar esos mismos síntomas en una persona enferma. Fue desarrollada a finales del siglo XVIII por el médico alemán Samuel Hahnemann.</p>
+            <p class="accent">Ideal para pequeñas y medianas explotaciones rurales.</p>
+        </div>
+        <div style="width:240px">
+          <img src="https://images.unsplash.com/photo-1570964251416-6ae7f9b8db47?q=80&w=393&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="borrego" style="width:100%;border-radius:8px;margin-bottom:12px">
+        </div>
+      </div>
+    </section>
+
+    <section id="manejo" class="section">
+      <h2>Manejo y cuidado</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Alimentación</h3>
+          <p>Basada en pastoreo, suplementación con forrajes y concentrados en etapas críticas (gestación, lactancia, corderos en crecimiento). Evitar el sobrepastoreo y mantener acceso continuo a agua potable.</p>
+          <ul>
+            <li>Forraje de calidad</li>
+            <li>Minerales y sales</li>
+            <li>Alimentación estratégica en sequía</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Reproducción</h3>
+          <p>El ciclo estral oscila alrededor de 17 días. Se puede emplear monta natural o inseminación artificial. Control del celo y manejo reproductivo mejora producción.</p>
+          <ul>
+            <li>Plan de apareamiento</li>
+            <li>Registro de partos</li>
+            <li>Cuidados prenatales</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Instalaciones</h3>
+          <p>Corrales limpios, ventilados y con sombreado. Diseño para manejo eficiente: pasillos, bretes y zonas de maternidad.</p>
+          <ul>
+            <li>Rotación de potreros</li>
+            <li>Zonas de parto separadas</li>
+            <li>Suelos bien drenados</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="sanidad" class="section">
+      <h2>Sanidad y tratamientos</h2>
+      <div class="card">
+        <p>La prevención es esencial. vacunaciones y desparasitaciones regulares, control de ectoparásitos y manejo de enfermedades respiratorias y digestivas son prácticas fundamentales.</p>
+        <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <div style="flex:1;min-width:220px">
+            <h3>Programas sanitarios</h3>
+            <ul>
+              <li>Calendario de vacunas</li>
+              <li>Desparasitación interna y externa</li>
+              <li>Chequeos dentales y de pezuñas</li>
+            </ul>
+          </div>
+          <div style="flex:1;min-width:220px">
+            <h3>Tratamientos comunes</h3>
+            <ul>
+              <li>Antiparasitarios: ivermectina, albendazol (según prescripción)</li>
+              <li>Antibióticos para infecciones bacterianas (solo bajo supervisión)</li>
+              <li>Suplementación vitamínica en etapas críticas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="actividades" class="section">
+      <h2>Actividades diarias y productivas</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Esquila</h3>
+          <p>La esquila se realiza generalmente una vez al año y debe realizarse con personal capacitado para evitar lesiones. La lana es un producto comercial importante.</p>
+        </div>
+        <div class="card">
+          <h3>Manejo de partos</h3>
+          <p>Preparar una zona limpia para partos, asistir cuando haya complicaciones y asegurar cuidados neonatales: colostro y control de temperatura.</p>
+        </div>
+        <div class="card">
+          <h3>Registros</h3>
+          <p>Llevar registro de nacimientos, pesajes, tratamientos y rendimiento es clave para la gestión y mejora genética.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="section">
+      <h2>Productos y comercialización</h2>
+      <div class="card">
+        <p>Los principales productos son carne, lana y leche. Además, existen subproductos como pieles y fertilizantes a partir de desechos orgánicos.</p>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+          <div style="flex:1;min-width:200px">
+            <div style="font-weight:800">Carne</div>
+            <div style="color:var(--muted)">Cortes, carne para consumo local y mercados especializados.</div>
+          </div>
+          <div style="flex:1;min-width:200px">
+            <div style="font-weight:800">Lana</div>
+            <div style="color:var(--muted)">Transformación para textiles, artesanías y mercados nicho.</div>
+          </div>
+          <div style="flex:1;min-width:200px">
+            <div style="font-weight:800">Leche</div>
+            <div style="color:var(--muted)">Producción de quesos y derivados.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="innovacion" class="section">
+      <h2>Innovación y sostenibilidad</h2>
+      <div class="card">
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <div style="flex:1;min-width:220px">
+1. Plataformas digitales de seguimiento del paciente.
+ <li>Usar apps o software donde el paciente pueda:<l/i>
+<li>Registrar síntomas diarios.<l/i>
+<li>Anotar cambios físicos y emocionales.<l/i>
+<li>Recibir recordatorios del tratamiento.<l/i>
+<li>Generar reportes automáticos de evolución.<l/i>
+<li>Esto permitiría decisiones más objetivas y mejor control del proceso.<l/i>
+        </ul>
+          </div>
+          <div style="flex:1;min-width:220px">
+2. Inteligencia artificial y análisis de datos. 
+<li>La tecnología puede ayudar a:<l/i>
+<li>Analizar grandes volúmenes de casos clínicos.<l/i>
+<li>Detectar patrones de mejora o falta de respuesta.<l/i>
+<li>Comparar resultados entre tratamientos.<l/i>
+<li>La IA no “decide el remedio”, pero apoya al profesional con información basada en datos.<l/i></p>
+        <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+          <div class="chip">Rotación</div>
+          <div class="chip">Monitoreo</div>
+          <div class="chip">Mejoramiento</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Preguntas frecuentes</h2>
+      <div class="card accordion" id="accordion">
+        <div class="acc-item">
+          <div class="acc-head">¿Cuánto cuesta iniciar una pequeña exploración?<span class="badge">Depende</span></div>
+          <div class="acc-body"><p>Los costos varían según la región, número de animales y tipo de instalaciones. Una pequeña parvada de 10-20 ovejas puede iniciarse con inversión moderada en infraestructura mínima y compra de animales.</p></div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">¿Qué vacunas son necesarias?<span class="badge">Básicas</span></div>
+          <div class="acc-body"><p>Las vacunas básicas incluyen enfermedades locales (consultar al veterinario). Mantener calendario anual y reforzamientos según riesgo.</p></div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">¿Cómo vender lana o carne?<span class="badge">Mercados</span></div>
+          <div class="acc-body"><p>Contactar cooperativas, mercados locales, tiendas de artesanía, o procesadores. La calidad y presentación mejoran el precio.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contacto y recursos</h2>
+      <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <p>¿Quieres más recursos o una guía personalizada para tu proyecto? Escribe un correo o descarga la guía rápida en PDF.</p>
+          <p style="margin-top:8px"><strong>Email:</strong> lunaluisa420@gmail.com</p>
+          <strong>Instagram:</strong> @lunal_uisa420</p>
+         <strong>TikTok:</strong>  @luisaluna094
+        </div>
+        <div style="min-width:200px">
+          <a href="#" class="cta">Descargar guía rápida</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:800">Ovinocultura y medicina homeopática — Guía práctica</div>
+        <div style="font-size:13px;color:var(--muted)">Diseñado para productores y entusiastas rurales.</div>
+      </div>
+      <div style="color:var(--muted);font-size:13px">© 2025 Ovinocultura y medicina homeopática · Hecho por Fernando Pastrana </div>
+    </div>
+  </footer>
+
+  <script>
+    // Accordion behaviour
+    document.querySelectorAll('.acc-head').forEach(head =>{
+      head.addEventListener('click', ()=>{
+        const body = head.nextElementSibling;
+        const open = body.style.display === 'block';
+        document.querySelectorAll('.acc-body').forEach(b=>b.style.display='none');
+        if(!open) body.style.display = 'block';
+      })
+    });
+  </script>
+</body>
+</html>
